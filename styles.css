@@ -1,0 +1,280 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background: linear-gradient(to bottom right, #6a00f4, #23036a);
+    padding: 0 20px;
+    overflow-x: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Header Styling */
+.header {
+    background-color: transparent;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative; /* Changed to relative */
+    top: 0;
+    left: 0; /* Added to align with viewport */
+    width: 100%; /* Added to ensure full width */
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.logo img {
+    width: 150px;
+    transition: all 0.3s ease;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    color: #00c853;
+}
+
+.nav-buttons {
+    display: flex;
+}
+
+/* Login and Get Started Button Styling */
+.login-btn,
+.cta-btn {
+    background-color: #000;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    border: 2px solid white;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.login-btn:hover,
+.cta-btn:hover {
+    background-color: #00c853;
+    color: white;
+    border-color: #00c853;
+}
+
+
+/* Hero Section Styling */
+/* Hero Section Styling */
+.hero {
+    text-align: center;
+    margin-top: 60px; /* Slightly reduced for a more compact look */
+    padding: 20px;
+    animation: fadeIn 1.5s ease-in-out; /* Faster animation for a snappier feel */
+}
+
+.hero h1 {
+    font-size: 3.5rem; /* Slightly smaller for a more concise appearance */
+    font-weight: 700;
+    line-height: 1.1;
+    color: white;
+    text-shadow: 0 0 8px rgba(0, 0, 0, 0.3); /* Reduced shadow for subtler effect */
+    margin-bottom: 15px; /* Reduced for compactness */
+}
+
+.hero h1 span {
+    font-weight: bold;
+    color: #00c853;
+}
+
+.hero p {
+    font-size: 1.1rem; /* Slightly smaller for conciseness */
+    margin: 15px 0; /* Reduced margin for better spacing */
+    color: #e0e0e0;
+}
+
+.hero .cta-btn {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* Slightly less pronounced shadow */
+}
+
+
+/* Keyframes for Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Sponsorship Section */
+.sponsorship {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.sponsorship-card, .viewers-card {
+    background-color: rgba(27, 28, 54, 0.9);
+    padding: 30px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+    text-align: left;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.sponsorship-card:hover, .viewers-card:hover {
+    transform: translateY(-10px);
+}
+
+.sponsorship-card h3, .viewers-card h3 {
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    color: #00c853;
+}
+
+.action-buttons {
+    margin-top: 15px;
+}
+
+.accept-btn, .decline-btn {
+    padding: 10px 25px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    margin-right: 10px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.accept-btn {
+    background-color: #00c853;
+    color: white;
+}
+
+.decline-btn {
+    background-color: #d50000;
+    color: white;
+}
+
+.accept-btn:hover, .decline-btn:hover {
+    opacity: 0.8;
+}
+
+/* Chat Section */
+.chat {
+    background: linear-gradient(135deg, #1c1e2e, #232540);
+    margin-top: 30px; /* Reduced margin-top */
+    padding: 20px; /* Reduced padding */
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    max-width: 500px; /* Reduced max-width */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.chat-box h4 {
+    color: #00c853;
+    font-size: 1.4rem; /* Slightly reduced font-size */
+    margin-bottom: 15px; /* Reduced margin-bottom */
+}
+
+.chat-content {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 10px; /* Reduced padding */
+    border-radius: 10px;
+    margin-bottom: 15px; /* Reduced margin-bottom */
+}
+
+.chat-message {
+    color: #e0e0e0;
+    margin-bottom: 10px;
+}
+
+.chat-input {
+    width: 100%;
+    padding: 8px; /* Reduced padding */
+    border-radius: 25px;
+    border: none;
+    margin-top: 10px;
+    background-color: #fff;
+    color: #333;
+}
+
+.send-btn {
+    background-color: #00c853;
+    color: white;
+    padding: 8px 20px; /* Reduced padding */
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.send-btn:hover {
+    opacity: 0.8;
+}
+
+/* Footer Section */
+.footer {
+    background: linear-gradient(to right, #2a0088, #6a00f4);
+    padding: 1px 5px; /* Minimal padding */
+    border-radius: 2px; /* Minimal border radius */
+    margin-top: 5px; /* Minimal margin-top */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.5); /* Minimal shadow */
+    color: white;
+    text-align: center;
+}
+
+.footer-content {
+    margin-bottom: 1px; /* Minimal margin-bottom */
+}
+
+.footer p {
+    color: #e0e0e0;
+    margin-bottom: 1px; /* Minimal margin-bottom */
+    font-size: 0.75rem; /* Reduced font size */
+}
+
+.footer-buttons {
+    margin-top: 1px; /* Minimal margin-top */
+}
+
+.footer-social {
+    margin-top: 1px; /* Minimal margin-top */
+}
+
+.footer-social a {
+    margin: 0 2px; /* Minimal margin between icons */
+    transition: transform 0.3s ease;
+}
+
+.footer-social img {
+    width: 10px; /* Minimal icon size */
+    height: 10px;
+}
+

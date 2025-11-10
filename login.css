@@ -1,0 +1,123 @@
+body {
+    background: rgb(96, 35, 191);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+.login-box {
+    width: 300px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0px 15px 25px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+    animation: fadeIn 1s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.login-box h2 {
+    margin: 0 0 30px;
+    padding: 0;
+    color: rgb(96, 35, 191);
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.login-box .user-box {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.login-box .user-box input {
+    width: 100%;
+    padding: 10px 0;
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 30px;
+    border: none;
+    border-bottom: 2px solid #333;
+    outline: none;
+    background: transparent;
+    transition: border-color 0.3s ease;
+}
+
+.login-box .user-box input:focus {
+    border-color: #ff5252;
+}
+
+.login-box .user-box label {
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 10px 0;
+    font-size: 16px;
+    color: #333;
+    pointer-events: none;
+    transition: transform 0.5s ease, color 0.5s ease;
+}
+
+.login-box .user-box input:focus ~ label,
+.login-box .user-box input:valid ~ label {
+    transform: translateY(-20px);
+    color: #ff5252;
+    font-size: 12px;
+}
+
+.login-box .login-button {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 60px;
+    background: rgb(96, 35, 191);
+    border-radius: 50%;
+    cursor: pointer;
+    text-align: center;
+    line-height: 60px;
+    color: transparent;
+    transition: color 0.3s ease-in-out, background-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    border: 3px solid transparent;
+}
+
+.login-box .login-button:hover {
+    color: #fff;
+    background-color: #28a745; /* Green color */
+    box-shadow: 0 10px 20px rgba(40, 167, 69, 0.6); /* Adjust shadow to match the green color */
+    border-color: #fff;
+}
+
+.forgot-password {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #999;
+    transition: color 0.3s ease;
+}
+
+.forgot-password a {
+    color: #ff5252;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.forgot-password a:hover {
+    color: #ff7979;
+}

@@ -1,0 +1,94 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #2e006d; /* Matches the purple background of the first page */
+    color: #ffffff; /* White text to contrast the purple background */
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 80%;
+    margin: 50px auto;
+    padding: 20px;
+    background: #340a8b; /* Slightly darker purple for contrast */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    opacity: 0;
+    transform: translateY(-50px);
+    animation: fadeInSlideDown 1s forwards;
+}
+
+h1 {
+    text-align: center;
+    color: #00ff66; /* Green text for the heading similar to the "GAME" text on the first page */
+}
+
+.genre-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+.genre-item {
+    width: 48%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #6600cc; /* Purple border */
+    border-radius: 8px;
+    position: relative;
+    background-color: #4e0e9b; /* Darker background for genre items */
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.genre-item:hover {
+    border-color: #00ff66; /* Green border on hover */
+    background-color: #6600cc; /* Lighter purple on hover */
+}
+
+.genre-item.selected {
+    border-color: #00ff66; /* Green border for selected item */
+    background-color: #00cc66; /* Green background for selected item */
+}
+
+.genre-item.selected::after {
+    content: '✔';
+    font-size: 24px;
+    color: #ffffff; /* White check mark */
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+
+#submit {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    font-size: 18px;
+    color: #ffffff; /* White text */
+    background: #000; /* Green background for the button */
+    border: 2px solid white; /* Green border */
+    border-radius: 8px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    cursor: pointer;
+}
+
+#submit:hover {
+    background-color: #00c853; /* Blue background on hover */
+    color: #fff;
+}
+
+@keyframes fadeInSlideDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
